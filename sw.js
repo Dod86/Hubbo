@@ -1,5 +1,5 @@
 // Bump this string whenever you upload a new version of the app.
-const CACHE = "hubbo-v351";
+const CACHE = "hubbo-v353";
 
 const CORE = [
   "./",
@@ -174,6 +174,13 @@ self.addEventListener("fetch", (event) => {
     (sameOrigin && url.pathname.includes("/vendor/react")) ||
     (url.hostname === "unpkg.com" && /\/react(-dom)?@/.test(url.pathname));
   if (isBootstrapScript) return;
+
+  // v351: il ponte dell'app Android (capacitor-bridge.js) non passa MAI dalla
+  // cache: è un file locale dell'app, sempre disponibile. Prima era servito
+  // "cache-first" e, finché il nome della cache non cambiava, il telefono
+  // continuava a usare la prima copia vista: le correzioni al ponte (splash,
+  // barre di sistema) non arrivavano anche dopo aver reinstallato l'app.
+  if (sameOrigin && url.pathname.endsWith("/capacitor-bridge.js")) return;
 
   // The page itself is fetched network-first: online you always get the newest
   // build, offline you still get the cached one.
