@@ -1,9 +1,10 @@
 // Bump this string whenever you upload a new version of the app.
-const CACHE = "hubbo-v353";
+const CACHE = "hubbo-v353-landing";
 
 const CORE = [
   "./",
   "./index.html",
+  "./app.html",
   "./manifest.json",
   // Parte 8A: copia locale immutabile della release. Il catalogo remoto è
   // fuori dal CORE e resta network-first; questo file esiste solo per
@@ -196,7 +197,7 @@ self.addEventListener("fetch", (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match("./index.html")))
+        .catch(() => caches.match(req).then((cached) => cached || caches.match("./app.html")))
     );
     return;
   }

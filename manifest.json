@@ -2,7 +2,7 @@
   "name": "Hubbo — Gestione abbonamenti",
   "short_name": "Hubbo",
   "description": "Tieni sotto controllo tutti i tuoi abbonamenti: quanto spendi al mese, quando si rinnovano, quali puoi tagliare.",
-  "start_url": "./index.html",
+  "start_url": "./app.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
