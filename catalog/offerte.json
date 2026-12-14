@@ -3567,7 +3567,7 @@
         "poi": "15,99 €/mese (piano Individuale)",
         "nota": "La durata mostrata può variare secondo Google stessa; non è disponibile per chi ha già avuto Premium, YouTube Music Premium o Google Play Musica.",
         "link": "https://www.youtube.com/premium",
-        "verificato": "2026-09-17"
+        "verificato": "2026-12-14"
       },
       "link": "https://www.youtube.com/paid_memberships",
       "verificato": "2026-12-14",
@@ -3598,7 +3598,8 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 0,
-          "verificato": "2026-12-14"
+          "verificato": "2026-12-14",
+          "nota": "Prezzo verificato da Erny nell'app YouTube (account italiano) il 14/12/2026; la pagina web pubblica mostra prezzi esteri."
         },
         {
           "nome": "Individuale",
@@ -3606,7 +3607,8 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 0,
-          "verificato": "2026-12-14"
+          "verificato": "2026-12-14",
+          "nota": "Prezzo verificato da Erny nell'app YouTube (account italiano) il 14/12/2026; la pagina web pubblica mostra prezzi esteri."
         },
         {
           "nome": "Studenti",
@@ -3614,7 +3616,8 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 0,
-          "verificato": "2026-12-14"
+          "verificato": "2026-12-14",
+          "nota": "Prezzo verificato da Erny nell'app YouTube (account italiano) il 14/12/2026; la pagina web pubblica mostra prezzi esteri."
         },
         {
           "nome": "Famiglia",
@@ -3622,7 +3625,8 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 0,
-          "verificato": "2026-12-14"
+          "verificato": "2026-12-14",
+          "nota": "Prezzo verificato da Erny nell'app YouTube (account italiano) il 14/12/2026; la pagina web pubblica mostra prezzi esteri."
         }
       ],
       "listinoVerificato": "2026-12-14"
@@ -5683,7 +5687,7 @@
         "verificato": "2026-09-17"
       },
       "link": "https://www.amazon.it/kucentral",
-      "verificato": "2026-09-10",
+      "verificato": "2026-12-14",
       "listino": [
         {
           "nome": "Kindle Unlimited",
@@ -5694,18 +5698,19 @@
           "vincoloMesi": 0,
           "nota": "Prezzo ordinario dopo la prova indicato da Amazon; verificare eventuali modifiche nel proprio account.",
           "fonte": "https://programma-affiliazione.amazon.it/promotion/kindleunlimited",
-          "verificato": "2026-09-23",
+          "verificato": "2026-12-14",
           "confrontoAutomatico": false
         }
       ],
-      "listinoVerificato": "2026-09-23",
+      "listinoVerificato": "2026-12-14",
       "fontePrezzi": "https://programma-affiliazione.amazon.it/promotion/kindleunlimited",
       "notaPrezzi": "Tariffe del piano e del canale indicati. Controllare idoneità, quantità, imposte ed extra prima di applicare. Fonte e condizioni sono riportate in ogni riga.",
       "statoPrezzi": {
         "stato": "strutturato",
-        "aggiornato": "2026-09-23",
+        "aggiornato": "2026-12-14",
         "origine": "fonte-pubblica"
-      }
+      },
+      "nota": "Dal 22/10/2026 si chiama Kindle+ anche in Italia: cambiano solo nome e grafica, prezzo invariato."
     },
     {
       "servizio": "Paramount+",
@@ -6637,12 +6642,12 @@
         "poi": "11,99 €/mese (piano Individuale)",
         "nota": "La durata mostrata può variare secondo Google stessa; una sola prova per metodo di pagamento.",
         "link": "https://music.youtube.com/music_premium",
-        "verificato": "2026-09-17",
+        "verificato": "2026-12-14",
         "piano": "Individuale"
       },
       "nota": "Incluso nell'abbonamento a YouTube Premium.",
       "link": "https://myaccount.google.com/subscriptions",
-      "verificato": "2026-09-19",
+      "verificato": "2026-12-14",
       "fonteAnnuale": "https://support.google.com/youtube/answer/11417260?hl=it",
       "listino": [
         {
@@ -6652,20 +6657,43 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 0,
-          "nota": "Prezzo già presente nella v312, verifica dichiarata 2026-09-17. Trascritto in formato strutturato; confermare la tariffa attuale prima di applicare.",
+          "nota": "Prezzo verificato da Erny nell'app YouTube Music (account italiano) il 14/12/2026.",
           "fonte": "https://music.youtube.com/music_premium",
-          "verificato": "2026-09-17",
-          "confrontoAutomatico": false,
-          "provenienza": "migrazione-v312-provaGratuita.poi"
+          "verificato": "2026-12-14",
+          "confrontoAutomatico": false
+        },
+        {
+          "nome": "Famiglia",
+          "prezzo": 19.99,
+          "valuta": "EUR",
+          "frequenza": "mensile",
+          "addebito": "mensile",
+          "vincoloMesi": 0,
+          "nota": "Prezzo verificato da Erny nell'app YouTube Music (account italiano) il 14/12/2026. Fino a 5 membri della stessa abitazione oltre al gestore.",
+          "fonte": "https://music.youtube.com/music_premium",
+          "verificato": "2026-12-14",
+          "confrontoAutomatico": false
+        },
+        {
+          "nome": "Studenti",
+          "prezzo": 6.49,
+          "valuta": "EUR",
+          "frequenza": "mensile",
+          "addebito": "mensile",
+          "vincoloMesi": 0,
+          "nota": "Prezzo verificato da Erny nell'app YouTube Music (account italiano) il 14/12/2026. Verifica annuale dell'idoneità.",
+          "fonte": "https://music.youtube.com/music_premium",
+          "verificato": "2026-12-14",
+          "confrontoAutomatico": false
         }
       ],
-      "listinoVerificato": "2026-09-17",
+      "listinoVerificato": "2026-12-14",
       "fontePrezzi": "https://music.youtube.com/music_premium",
-      "notaPrezzi": "Migrazione di un importo esplicito già presente nella v312; la data di verifica originale è conservata. Nessuna nuova verifica del prezzo al checkout.",
+      "notaPrezzi": "Tariffe del piano e del canale indicati. Controllare idoneità, quantità, imposte ed extra prima di applicare. Fonte e condizioni sono riportate in ogni riga.",
       "statoPrezzi": {
         "stato": "strutturato",
-        "aggiornato": "2026-09-23",
-        "origine": "migrazione-v312"
+        "aggiornato": "2026-12-14",
+        "origine": "fonte-pubblica"
       }
     },
     {
@@ -7808,7 +7836,7 @@
         "disponibile": false
       },
       "link": "https://app.clickup.com/settings/billing",
-      "verificato": "2026-09-09",
+      "verificato": "2026-12-14",
       "listino": [
         {
           "nome": "Unlimited · 1 utente",
@@ -7866,7 +7894,8 @@
         "stato": "strutturato",
         "aggiornato": "2026-09-23",
         "origine": "fonte-pubblica"
-      }
+      },
+      "nota": "ClickUp ha rifatto i piani: ora Free, Core, Business, Enterprise e Max (prezzi solo in dollari). Unlimited non si può più sottoscrivere; i clienti esistenti non vengono migrati prima di gennaio 2027. Le righe Unlimited/Business restano per chi le ha già."
     },
     {
       "servizio": "Linear",
@@ -8224,7 +8253,8 @@
         }
       ],
       "notaPrezzi": "Tariffe del piano e del canale indicati. Controllare idoneità, quantità, imposte ed extra prima di applicare. Fonte e condizioni sono riportate in ogni riga.",
-      "listinoVerificato": "2026-12-14"
+      "listinoVerificato": "2026-12-14",
+      "nota": "Aumento dei prezzi annunciato da JetBrains dal 1/2/2027 (circa +5% in euro): i prezzi qui sotto valgono fino al 31/1/2027. Chi rinnova prima può bloccare il prezzo attuale."
     },
     {
       "servizio": "Setapp",
@@ -9429,7 +9459,7 @@
         "disponibile": false
       },
       "link": "https://stock.adobe.com/it/plans",
-      "verificato": "2026-11-22",
+      "verificato": "2026-12-14",
       "nota": "I pacchetti crediti una tantum non sono abbonamenti e non entrano nel listino ricorrente. I prezzi sotto sono piani annuali con addebito mensile.",
       "fontePrezzi": "https://stock.adobe.com/it/plans",
       "listino": [
@@ -9439,17 +9469,18 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 12,
-          "verificato": "2026-11-08",
+          "verificato": "2026-12-14",
           "valuta": "EUR"
         },
         {
           "nome": "10 crediti Stock/mese + AI Studio",
-          "prezzo": 39.99,
+          "prezzo": 34.99,
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 12,
-          "verificato": "2026-11-08",
-          "valuta": "EUR"
+          "verificato": "2026-12-14",
+          "valuta": "EUR",
+          "nota": "Prezzo mostrato come normale sulla pagina (nessun prezzo barrato o scadenza); a novembre era 39,99 €. IVA non indicata sulla pagina."
         },
         {
           "nome": "40 crediti Stock/mese + AI Studio",
@@ -9457,7 +9488,7 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 12,
-          "verificato": "2026-11-08",
+          "verificato": "2026-12-14",
           "valuta": "EUR"
         },
         {
@@ -9466,23 +9497,23 @@
           "frequenza": "mensile",
           "addebito": "mensile",
           "vincoloMesi": 12,
-          "verificato": "2026-11-08",
+          "verificato": "2026-12-14",
           "valuta": "EUR"
         }
       ],
-      "listinoVerificato": "2026-11-22",
+      "listinoVerificato": "2026-12-14",
       "provaGratuita": {
         "disponibile": true,
         "giorni": 7,
-        "poi": "39,99 €/mese",
+        "poi": "34,99 €/mese",
         "piano": "10 crediti Stock/mese + AI Studio",
         "nota": "Solo sul piano 10 crediti + AI Studio. Annullando dopo 14 giorni si paga una penale.",
         "link": "https://stock.adobe.com/it/plans",
-        "verificato": "2026-11-22"
+        "verificato": "2026-12-14"
       },
       "statoPrezzi": {
         "stato": "strutturato",
-        "aggiornato": "2026-11-22",
+        "aggiornato": "2026-12-14",
         "origine": "fonte-pubblica"
       }
     },
@@ -15093,8 +15124,16 @@
         "nome": "YouTube Music",
         "piani": [
           {
+            "id": "plan-youtube-music-famiglia",
+            "nome": "Famiglia"
+          },
+          {
             "id": "plan-youtube-music-individuale",
             "nome": "Individuale"
+          },
+          {
+            "id": "plan-youtube-music-studenti",
+            "nome": "Studenti"
           }
         ]
       },
@@ -18269,6 +18308,9 @@
             "id": "plan-kindle-unlimited-kindle-unlimited",
             "nome": "Kindle Unlimited"
           }
+        ],
+        "alias": [
+          "Kindle+"
         ]
       },
       {
