@@ -1,8 +1,8 @@
 {
-  "catalogVersion": 15,
+  "catalogVersion": 16,
   "schemaVersion": 5,
-  "generatedAt": "2026-11-22T22:21:26.284Z",
+  "generatedAt": "2026-12-14T08:33:06.000Z",
   "minAppVersion": "v313",
-  "catalogUrl": "https://dod86.github.io/Hubbo/catalog/versions/v000015/offerte.json",
-  "sha256": "0cb7b4d9aae875e80b30f807344eecb92672751c17339dbe0734fe1118e8929f"
+  "catalogUrl": "https://dod86.github.io/Hubbo/catalog/versions/v000016/offerte.json",
+  "sha256": "829800b8b8791bb0439d95d3c2b4877ca017ac6285d01e6494475191dc758144"
 }
